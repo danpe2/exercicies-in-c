@@ -16,7 +16,7 @@ float averege(float avg1, float avg2){
   return (avg1+avg2)/2;
 }
 int main(void){
-  int nota1 = 9, nota2 = 7;
+  float nota1 = 9, nota2 = 7;
   printf("%s\n", strg(averege(nota1, nota2)));
   return 0;
 }
